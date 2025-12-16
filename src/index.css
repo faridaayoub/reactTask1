@@ -1,0 +1,135 @@
+.navigation{
+    background-color: #2C3E50;
+    padding: 20px 100px;
+}
+.navigation .navbar-brand{
+    font-weight: 700;
+    font-size: 32px;
+}
+.nav-link{
+    margin-left: 24px;
+    font-weight: 700;
+}
+.homepage{
+    background-color: #19BC9C;
+}
+.avatar{
+    width: 20%;
+}
+.line{
+    border-top: 4px solid #FFFFFF;
+    width: 80px;
+}
+.framework{
+    font-weight: 700;
+}
+footer{
+    background-color: #2C3E50;
+}
+.foot{
+    background-color: #1A252F;
+    color: #FFFFFF;
+    p{
+        margin-bottom: 0;
+    }
+}
+.mediacircle{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 8px;
+    border: 1px solid #FFFFFF;
+}
+.about {
+    background-color: #19BC9C;
+    h1{
+        font-weight: 700;
+    }
+}
+.contactline{
+    border-top: 4px solid #2C3E50;
+    width: 80px;
+}
+.starcolor{
+    color: #2C3E50;
+}
+.contactus{
+    h1{
+        font-weight: 700;
+        color: #2C3E50;
+    }
+}
+.submitbtn{
+    background-color: #19BC9C;
+    color: #FFFFFF;
+}
+.portfolio{
+    h1{
+        color: #2C3E50;
+        font-weight: 700;
+    }
+}
+
+.zoomimg{
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 20;
+    width: 40%;
+    position: fixed;
+}
+.portfolio{
+    h1{
+        text-decoration: none;
+    }
+}
+.active::after{
+    content: '';
+    display: block;
+    width: 100%;
+    height: 40px;
+    background-color: #19BC9C;
+    position: absolute;
+    border-radius: 10px;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.nav-link{
+    position: relative;
+}
+.portimg { 
+    position: relative; 
+}
+
+.imgoverlay{
+    z-index: 2;    
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    background-color:#19BC9C;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    font-size: 120px;
+    font-weight: 600 ;
+    color: #FFFFFF;  
+    pointer-events: none;
+}
+
+.portimg img{
+    display: block;
+    width: 100%;
+}
+
+.portimg:hover .imgoverlay{
+    opacity: 0.8;
+}
+.portfoliooverlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: 10;
+}
